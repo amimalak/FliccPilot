@@ -1,8 +1,8 @@
-# FramePilot — Agentic AI Photography Assistant
+# Flicc Pilot — Agentic AI Photography Assistant
 
-FramePilot is a real-time AI photography assistant that uses computer vision and computational photography to help users achieve their creative intentions without requiring professional camera equipment.
+Flicc Pilot is a real-time AI photography assistant that uses computer vision and computational photography to help users achieve their creative intentions without requiring professional camera equipment.
 
-The project explores how an autonomous AI agent can analyze a scene, select appropriate camera settings, apply computational adjustments, and continuously evaluate its results.
+The project explores how an autonomous AI agent can analyze a scene, select appropriate virtual camera settings, apply computational adjustments, and continuously evaluate its results.
 
 ## Features
 
@@ -42,5 +42,4 @@ The project explores how an autonomous AI agent can analyze a scene, select appr
 
 ## Future Development
 
-Explore integration with wearable devices, including Meta smart glasses, to enable hands-free, context-aware photography assistance.
-
+Explore integration with wearable devices, including Meta smart glasses, to enable hands-free, context-aware photography assistance. The initial prototype will use a standard webcam and computationally simulate camera settings rather than physically modify camera hardware. 
